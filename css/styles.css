@@ -934,6 +934,7 @@ body.light .hero-button {
   .hero-slogan {
     top: 275px;
     right: 16px;
+    max-width: calc(100vw - 32px);
     font-size: 16px;
   }
 
@@ -1045,23 +1046,23 @@ body.light .hero-button {
     }
 
     .member-name {
-        font-size: 2rem;
+    font-size: 1.5rem;
     }
 
     .member-role {
-        font-size: 1.2rem;
+      font-size: 1rem;
     }
 
     .member-name::before,
     .member-name::after {
-        width: 50px;
+      width: 28px;
     }
 
     .member-name::before {
-        left: -70px;
+      left: -38px;
     }
 
     .member-name::after {
-        right: -70px;
+      right: -38px;
     }
 }
