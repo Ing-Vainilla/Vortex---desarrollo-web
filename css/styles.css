@@ -37,6 +37,7 @@ body.light {
 html {
   scroll-behavior: smooth;
   scroll-padding-top: var(--header-height);
+  overflow-x: hidden;
 }
 
 body {
@@ -440,6 +441,7 @@ body.light .hero-button {
     position: relative;
     perspective: 1000px;
     margin-top: 80px;
+    overflow: hidden;
 }
 
 .carousel-track {
