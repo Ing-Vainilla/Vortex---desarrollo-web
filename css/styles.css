@@ -10,7 +10,6 @@
   --morado: #6956db;
   --lima: #b2f52b;
   --borde: rgba(242, 243, 239, 0.72);
-  --borde-suave: rgba(179, 186, 243, 0.38);
   --color-error: #ffb4b4;
   --color-exito: #b2f52b;
   --alto-encabezado: 76px;
@@ -26,7 +25,6 @@ body.light {
   --morado: #6956db;
   --lima: #557800;
   --borde: rgba(38, 32, 68, 0.72);
-  --borde-suave: rgba(81, 64, 188, 0.42);
 }
 
 
@@ -116,10 +114,6 @@ textarea {
   background: var(--fondo-principal);
 }
 
-body.light .encabezado-sitio {
-  background: var(--fondo-principal);
-}
-
 .logo,
 .logo-pie {
   justify-self: start;
@@ -196,10 +190,7 @@ body.light .encabezado-sitio {
 .portada {
   position: relative;
   min-height: 100svh;
-  display: flex;
-  align-items: flex-end;
   overflow: hidden;
-  padding: 11vh clamp(24px, 5vw, 80px) 7vh;
   background: var(--fondo-principal);
 }
 
@@ -310,7 +301,6 @@ body.light .trama-portada {
 }
 
 body.light .boton-portada {
-  background: var(--morado);
   color: #fff;
 }
 
@@ -325,7 +315,6 @@ body.light .boton-portada {
 
 
 .titulo-seccion {
-  position: relative;
   max-width: 760px;
   margin-bottom: 48px;
 }
@@ -419,7 +408,6 @@ body.light .boton-portada {
   min-height: 0;
   padding: 48px 24px 24px;
   border: 1px solid var(--borde);
-  background: transparent;
   text-align: left;
 }
 
@@ -599,15 +587,10 @@ body.light .boton-portada {
 }
 
 .medio-galeria {
-  position: relative;
   height: clamp(240px, 23vw, 320px);
   overflow: hidden;
   border: 1px solid var(--borde);
   background: transparent;
-}
-
-.medio-galeria::after {
-  content: none;
 }
 
 .medio-galeria img,
@@ -901,8 +884,6 @@ body.light .boton-portada {
 
   .portada {
     min-height: 760px;
-    align-items: flex-start;
-    padding: 118px 16px 28px;
   }
 
   .ilustracion-portada {
