@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Vortex es un estudio creativo independiente que explora la creatividad digital, el arte y la tecnologia." />
-    <meta property="og:title" content="Vortex - Estudio creativo digital" />
-    <meta property="og:description" content="Exploramos nuevas dimensiones de la creatividad digital." />
-    <meta property="og:image" content="img/image-4.png" />
+    <meta name="description" content="Conoce Vortex. Transforma el ejercicio en casa en una aventura narrativa 3D interactiva." />
+    <meta property="og:title" content="Vortex | Fitness-Game de Shadow Boxing" />
+    <meta property="og:description" content="Atrévete a conocer Vortex, un juego donde aprendes a la vez que te diviertes." />
+    <meta property="og:image" content="img/compartir.png" />
     <meta property="og:type" content="website" />
     <title>Vortex</title>
     <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
@@ -17,16 +17,19 @@
     <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
+
+    <!-- Navegación -->
+
     <header class="site-header" id="inicio">
       <a class="logo" href="#inicio" aria-label="Ir al inicio">VORTEX<sup>®</sup></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
         <span></span><span></span><span></span>
-        <span class="sr-only">Abrir menu</span>
+        <span class="sr-only">Abrir menú</span>
       </button>
-      <nav class="main-nav" id="main-nav" aria-label="Navegacion principal">
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
         <a href="#acerca">Acerca</a>
         <a href="#proceso">Proceso</a>
-        <a href="#galeria">Galeria</a>
+        <a href="#galeria">Galería</a>
         <a href="#equipo">Equipo</a>
         <a href="#contacto">Contacto</a>
       </nav>
@@ -35,20 +38,28 @@
       </button>
     </header>
 
+
+<!-- Portada -->
+
+
     <main>
       <section class="hero" aria-labelledby="hero-title">
-        <img class="hero-art" src="img/image-4.png" alt="Composicion abstracta de formas luminosas azules" />
+        <img class="hero-art" src="img/fondo2.png" alt="Personaje abstracto de Vortex" />
         <div class="hero-overlay"></div>
         <p class="hero-kicker">Wild Tech</p>
         <h1 id="hero-title">VORTEX</h1>
-        <p class="hero-slogan">Aquí va el eslogan</p>
+        <p class="hero-slogan">Transforma tu ejercicio en casa en una aventura interactiva.</p>
         <a class="hero-button" href="#acerca">Conoce el proyecto <span aria-hidden="true">↗</span></a>
       </section>
 
+
+<!-- Sección acerca de -->
+
+
       <section class="section about-section reveal" id="acerca" aria-labelledby="about-title">
         <div class="section-heading">
-          <p class="eyebrow">01 / Acerca</p>
-          <h2 id="about-title">Combine mecánicas y narrativa 3D interactiva mediante visión artificial</h2>
+          <p class="eyebrow">01 / Acerca - Objetivo general</p>
+          <h2 id="about-title">Combina mecánicas y narrativa 3D interactiva mediante visión artificial</h2>
         </div>
         <div class="about-grid">
           <article>
@@ -73,6 +84,10 @@
         </div>
       </section>
 
+
+<!-- Sección del equipo-->
+
+
       <section class="section team-section reveal" id="equipo" aria-labelledby="team-title">
         <div class="section-heading">
           <p class="eyebrow">02 / Equipo</p>
@@ -80,25 +95,29 @@
         </div>
         <div class="team-grid">
           <article class="team-card">
-            <div class="avatar" aria-hidden="true">I1</div>
+            <div class="avatar" aria-hidden="true">MC</div>
             <h3>Mafer Can</h3>
-            <p class="role">Diseñadora UX/UI</p>
+            <p class="role">Ingeniería en Desarrollo de Tecnología y Software</p>
             <p>Diseño de interfaz, componentes visuales y experiencia responsiva.</p>
           </article>
           <article class="team-card">
-            <div class="avatar" aria-hidden="true">I2</div>
+            <div class="avatar" aria-hidden="true">LG</div>
             <h3>Larissa García</h3>
-            <p class="role">Quality Assurance</p>
-            <p>La de las pruebas.</p>
+            <p class="role">Ingeniería en Desarrollo de Tecnología y Software</p>
+            <p>Diseño y ejecución de pruebas funcionales, validación de mecánicas y control de calidad.</p>
           </article>
           <article class="team-card">
-            <div class="avatar" aria-hidden="true">I3</div>
+            <div class="avatar" aria-hidden="true">RC</div>
             <h3>Rodin Coronado</h3>
-            <p class="role">Arquitecto de software</p>
+            <p class="role">Ingeniería en Desarrollo de Tecnología y Software</p>
             <p>El arquitecto de software y desarrollador del proyecto.</p>
           </article>
         </div>
       </section>
+
+
+<!-- Sección del proceso-->
+
 
       <section class="section process-section reveal" id="proceso" aria-labelledby="process-title">
         <div class="section-heading">
@@ -110,7 +129,7 @@
           <li><span>02</span><div><h3>Diseño UX/UI</h3><p>Construimos wireframes, paleta, tipografías y mockups.</p></div></li>
           <li><span>03</span><div><h3>Prototipo</h3><p>Desarrollamos la estructura visual y probamos la navegación principal.</p></div></li>
           <li><span>04</span><div><h3>Detección de movimiento</h3><p>Integramos visión artificial para reconocer golpes de shadow boxing con la webcam.</p></div></li>
-          <li><span>05</span><div><h3>Motor del juego y datos</h3><p>Realizamos la conexión a la base de datos y entorno en Docker. ¡Es lo útlimo que llevamos!</p></div></li>
+          <li><span>05</span><div><h3>Motor del juego y datos</h3><p>Realizamos la conexión a la base de datos y entorno en Docker. ¡Es lo último que llevamos!</p></div></li>
         </ol>
         <div class="process-details">
           <article>
@@ -125,6 +144,10 @@
         </div>
       </section>
 
+
+<!-- Sección de galería-->
+
+
       <section class="section gallery-section reveal" id="galeria" aria-labelledby="gallery-title">
         <div class="section-heading">
           <p class="eyebrow">04 / Galería</p>
@@ -134,43 +157,45 @@
         <button class="nav-arrow left"><i class="ri-arrow-left-s-line"></i></button>
         <div class="carousel-track">
             <div class="card" data-index="0">
-                <img src="img/menu.png" alt="Team Member 1">
+                <img src="img/menu.png" alt="Pantalla del menú principal">
             </div>
             <div class="card" data-index="1">
-                <img src="img/guardia.png" alt="Team Member 2">
+                <img src="img/guardia.png" alt="Posición de guardia jugando Vortex">
             </div>
             <div class="card" data-index="2">
-                <img src="img/gancho.png" alt="Team Member 3">
+                <img src="img/gancho.png" alt="Posición de gancho jugando Vortex">
             </div>
             <div class="card" data-index="3">
-                <img src="img/estadisticas.png" alt="Team Member 4">
+                <img src="img/estadisticas.png" alt="Pantalla de estadísticas completas">
             </div>
             <div class="card" data-index="4">
-                <img src="img/niveles.png" alt="Team Member 5">
+                <img src="img/niveles.png" alt="Pantalla de niveles de Vortex">
             </div>
             <div class="card" data-index="5">
-                <video src="img/Vortex Showcase.mp4" muted controls>
+                <video src="img/gameplay.mp4" muted controls>
                   Tu navegador no soporta la reproducción de video.
                 </video>
             </div>
         </div>
         <button class="nav-arrow right"><i class="ri-arrow-right-s-line"></i></button>
         </div>
+        <div class="member-info">
+          <h2 class="member-name">Menú principal</h2>
+          <p class="member-role">¡Explora nuestras configuraciones!</p>
+        </div>
+        <div class="dots">
+          <div class="dot active" data-index="0"></div>
+          <div class="dot" data-index="1"></div>
+          <div class="dot" data-index="2"></div>
+          <div class="dot" data-index="3"></div>
+          <div class="dot" data-index="4"></div>
+          <div class="dot" data-index="5"></div>
+        </div>
       </section>
 
-      <div class="member-info">
-        <h2 class="member-name">David Kim</h2>
-        <p class="member-role">Founder</p>
-      </div>
 
-      <div class="dots">
-        <div class="dot active" data-index="0"></div>
-        <div class="dot" data-index="1"></div>
-        <div class="dot" data-index="2"></div>
-        <div class="dot" data-index="3"></div>
-        <div class="dot" data-index="4"></div>
-        <div class="dot" data-index="5"></div>
-      </div>
+<!-- Seción de Preguntas frecuentes-->
+
 
       <section class="section faq-section reveal" id="faq" aria-labelledby="faq-title">
         <div class="section-heading">
@@ -189,6 +214,10 @@
         </div>
       </section>
 
+
+<!-- Sección de contacto-->
+
+
       <section class="section contact-section reveal" id="contacto" aria-labelledby="contact-title">
         <div class="section-heading">
           <p class="eyebrow">05 / Contacto</p>
@@ -196,8 +225,8 @@
         </div>
         <div class="contact-grid">
           <div class="contact-info">
-            <p><strong>Correo del equipo</strong><br /><a href="mailto:vortex@universidad.edu.mx">vortex@universidad.edu.mx</a></p>
-            <p><strong>Institución</strong><br />Universidad / Equipo Vortex</p>
+            <p><strong>Correo del representante</strong><br /><a href="mailto:15246509@modelo.edu.mx">15246509@modelo.edu.mx</a></p>
+            <p><strong>Institución</strong><br />Universidad Modelo</p>
           </div>
           <form id="contact-form" novalidate>
             <div class="form-field">
@@ -248,10 +277,14 @@
       </section>
     </main>
 
+
+<!-- Footer-->
+
+
     <footer class="site-footer">
       <a class="footer-logo" href="#inicio">VORTEX<sup>®</sup></a>
-      <p>Equipo Vortex · Desarrollo Web I · Wild Tech · 2026</p>
-      <a href="https://github.com/Rodiiin/VORTEX" target="_blank" aria-label="Repositorio del proyecto">Repositorio ↗</a>
+      <p>Equipo Vortex · Mafer Can · Lari García · Rodin Coronado · Desarrollo Web I · Universidad Modelo · 2026</p>
+      <a href="https://github.com/Rodiiin/VORTEX" target="_blank" rel="noopener noreferrer" aria-label="Repositorio del proyecto">Repositorio ↗</a>
     </footer>
 
     <script src="js/main.js"></script>

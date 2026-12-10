@@ -1,3 +1,5 @@
+// DATOS DE LA GALERÍA
+
 const teamMembers = [
   { name: "Menú principal", role: "¡Explora nuestras configuraciones!" },
   { name: "Posición de guardia", role: "¡Mírate, así se hace!" },
@@ -6,6 +8,7 @@ const teamMembers = [
   { name: "Niveles", role: "Disponibles tras avanzar en la trama" },
   { name: "Gameplay", role: "Esto es Vortex" },
 ];
+
 const menuToggle = document.querySelector(".menu-toggle");
 const mainNav = document.querySelector(".main-nav");
 const themeToggle = document.querySelector(".theme-toggle");
@@ -16,17 +19,23 @@ const memberName = document.querySelector(".member-name");
 const memberRole = document.querySelector(".member-role");
 const leftArrow = document.querySelector(".nav-arrow.left");
 const rightArrow = document.querySelector(".nav-arrow.right");
+
+// Estado del carrusel
 let currentIndex = 0;
 let isAnimating = false;
+
+
+// MENÚ MÓVIL (HAMBURGUESA)
 
 menuToggle.addEventListener("click", () => {
   const isOpen = mainNav.classList.toggle("open");
   menuToggle.setAttribute("aria-expanded", String(isOpen));
   menuToggle.querySelector(".sr-only").textContent = isOpen
-    ? "Cerrar menu"
-    : "Abrir menu";
+    ? "Cerrar menú"
+    : "Abrir menú";
 });
 
+// Cierra el menú al seleccionar un enlace de navegación
 mainNav.addEventListener("click", (event) => {
   if (event.target.matches("a")) {
     mainNav.classList.remove("open");
@@ -34,15 +43,23 @@ mainNav.addEventListener("click", (event) => {
   }
 });
 
+
+// MODO OSCURO / CLARO
+
+// Carga la preferencia guardada en localStorage
 const savedTheme = localStorage.getItem("vortex-theme");
 if (savedTheme === "light") {
   document.body.classList.add("light");
 }
 
+// Alterna el tema y guarda la selección
 themeToggle.addEventListener("click", () => {
   const isLight = document.body.classList.toggle("light");
   localStorage.setItem("vortex-theme", isLight ? "light" : "dark");
 });
+
+
+// ANIMACIÓN DE APARICIÓN AL HACER SCROLL
 
 const revealElements = document.querySelectorAll(".reveal");
 if ("IntersectionObserver" in window) {
@@ -63,6 +80,10 @@ if ("IntersectionObserver" in window) {
   revealElements.forEach((element) => element.classList.add("visible"));
 }
 
+
+// VALIDACIÓN DEL FORMULARIO DE CONTACTO
+
+// Reglas de validación por campo
 const validationRules = {
   name: (field) =>
     field.value.trim() ? "" : "Escribe tu nombre completo.",
@@ -84,6 +105,7 @@ const validationRules = {
     field.checked ? "" : "Debes aceptar el aviso de privacidad.",
 };
 
+// Muestra u oculta el mensaje de error junto al campo
 function showFieldError(field) {
   const rule = validationRules[field.name];
   if (!rule) return true;
@@ -96,6 +118,7 @@ function showFieldError(field) {
   return !message;
 }
 
+// Valida cada campo cuando pierde el foco o cambia
 Object.keys(validationRules).forEach((fieldName) => {
   const field = form.elements[fieldName];
   field.addEventListener(field.type === "checkbox" ? "change" : "blur", () =>
@@ -103,6 +126,7 @@ Object.keys(validationRules).forEach((fieldName) => {
   );
 });
 
+// Valida todos los campos al enviar el formulario
 form.addEventListener("submit", (event) => {
   event.preventDefault();
   let isValid = true;
@@ -117,6 +141,8 @@ form.addEventListener("submit", (event) => {
     return;
   }
 
+  // Muestra confirmación y limpia el formulario
+
   const success = document.querySelector("#form-success");
   success.textContent = "¡Gracias! Te responderemos pronto.";
   form.reset();
@@ -127,6 +153,10 @@ form.addEventListener("submit", (event) => {
   });
 });
 
+
+// GALERÍA DE IMÁGENES - CARRUSEL
+
+// Actualiza la posición de las tarjetas, puntos e información
 function updateCarousel(newIndex) {
   if (isAnimating) return;
   isAnimating = true;
@@ -142,7 +172,7 @@ function updateCarousel(newIndex) {
       "left-2",
       "right-1",
       "right-2",
-      "hidden",
+      "hidden"
     );
 
     if (offset === 0) {
@@ -179,6 +209,7 @@ function updateCarousel(newIndex) {
   }, 800);
 }
 
+// Controles por flechas, indicadores y clic en tarjetas
 leftArrow.addEventListener("click", () => {
   updateCarousel(currentIndex - 1);
 });
@@ -199,6 +230,7 @@ cards.forEach((card, i) => {
   });
 });
 
+// Navegación con flechas del teclado
 document.addEventListener("keydown", (e) => {
   if (e.key === "ArrowLeft") {
     updateCarousel(currentIndex - 1);
@@ -207,17 +239,25 @@ document.addEventListener("keydown", (e) => {
   }
 });
 
+// Soporte de deslizamiento táctil (swipe) en móvil
 let touchStartX = 0;
 let touchEndX = 0;
+const carouselContainer = document.querySelector(".carousel-container");
 
-document.addEventListener("touchstart", (e) => {
-  touchStartX = e.changedTouches[0].screenX;
-});
+if (carouselContainer) {
+  carouselContainer.addEventListener(
+    "touchstart",
+    (e) => {
+      touchStartX = e.changedTouches[0].screenX;
+    },
+    { passive: true }
+  );
 
-document.addEventListener("touchend", (e) => {
-  touchEndX = e.changedTouches[0].screenX;
-  handleSwipe();
-});
+  carouselContainer.addEventListener("touchend", (e) => {
+    touchEndX = e.changedTouches[0].screenX;
+    handleSwipe();
+  });
+}
 
 function handleSwipe() {
   const swipeThreshold = 50;
@@ -232,4 +272,19 @@ function handleSwipe() {
   }
 }
 
+// Inicializa el carrusel
 updateCarousel(0);
+
+
+// PREGUNTAS FRECUENTES (ACORDEÓN FAQ)
+
+const faqItems = document.querySelectorAll(".faq-list details");
+faqItems.forEach((item) => {
+  item.addEventListener("toggle", () => {
+    if (item.open) {
+      faqItems.forEach((other) => {
+        if (other !== item) other.open = false;
+      });
+    }
+  });
+});

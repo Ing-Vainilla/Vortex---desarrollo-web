@@ -1,7 +1,9 @@
+/*  MODO OSCURO - CLARO */
+
 :root {
   color-scheme: dark;
   --navy: #090A0D;
-  --navy-2: #0d2033;
+  --navy-2: #1B1D26;
   --panel: rgba(20, 43, 70, 0.74);
   --panel-light: rgba(215, 231, 237, 0.08);
   --text: #e8f3ff;
@@ -23,6 +25,10 @@ body.light {
   --accent: #3a789e;
   --border: rgba(58, 120, 158, 0.34);
 }
+
+
+/*  GENERAL  */
+
 
 * {
   box-sizing: border-box;
@@ -73,6 +79,10 @@ textarea {
   border: 0;
 }
 
+
+/*  NAVEGACIÓN  -  HEADER  */
+
+
 .site-header {
   position: fixed;
   z-index: 50;
@@ -85,7 +95,8 @@ textarea {
   align-items: center;
   padding: 0 clamp(20px, 5vw, 72px);
   border-bottom: 1px solid rgba(169, 223, 255, 0.12);
-  background: rgba(9, 24, 39, 0.72);
+  background: #1B1D26;
+  /*background: rgba(9, 24, 39, 0.72);*/
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
   transition: background-color 220ms ease;
@@ -152,6 +163,10 @@ body.light .site-header {
   display: none;
 }
 
+
+/*  PORTADA  */
+
+
 .hero {
   position: relative;
   min-height: 100svh;
@@ -172,8 +187,7 @@ body.light .site-header {
 
 .hero-art {
   object-fit: cover;
-  object-position: 58% 50%;
-  transform: scale(1.02) rotate(180deg);
+  /*object-position: 58% 50%;*/
 }
 
 .hero-overlay {
@@ -189,8 +203,7 @@ body.light .hero-overlay {
 .hero-kicker,
 .hero-slogan,
 .hero h1,
-.hero-button,
-.hero-card {
+.hero-button {
   position: relative;
   z-index: 2;
 }
@@ -221,11 +234,12 @@ body.light .hero-overlay {
 .hero-slogan {
   position: absolute;
   right: clamp(24px, 5vw, 80px);
+  max-width: 400px;
   top: 48%;
   margin: 0;
   color: var(--muted);
-  font-size: clamp(20px, 2.2vw, 34px);
-  text-transform: uppercase;
+  font-size: clamp(20px, 2.2vw, 24px);
+  text-align: right;
 }
 
 .hero-button {
@@ -247,6 +261,10 @@ body.light .hero-overlay {
   transition: background 180ms ease, transform 180ms ease;
 }
 
+body.light .hero-button {
+  background: var(--panel);
+}
+
 .hero-button:hover {
   background: rgba(169, 223, 255, 0.14);
   transform: translateY(-2px);
@@ -257,6 +275,10 @@ body.light .hero-overlay {
   margin: 0 auto;
   padding: 110px clamp(24px, 5vw, 72px);
 }
+
+
+/*  ACERCA DE  */
+
 
 .section-heading {
   max-width: 760px;
@@ -300,6 +322,10 @@ body.light .hero-overlay {
   background: var(--panel-light);
   padding: 28px;
 }
+
+
+/*  EQUIPO  */
+
 
 .about-grid h3,
 .process-details h3,
@@ -350,6 +376,10 @@ body.light .hero-overlay {
   text-transform: uppercase;
 }
 
+
+/*  PROCESO  */
+
+
 .timeline {
   margin: 0;
   padding: 0;
@@ -398,6 +428,10 @@ body.light .hero-overlay {
   gap: 18px;
   margin-top: 24px;
 }
+
+
+/* GALERÍA DE IMÁGENES*/
+
 
 .carousel-container {
     width: 100%;
@@ -539,10 +573,11 @@ body.light .hero-overlay {
 .member-info {
     text-align: center;
     transition: all 0.5s ease-out;
+    margin-top: 80px;
 }
 
 .member-name {
-    color: #a9dfff;
+    color: var(--accent);
     font-size: 2.5rem;
     font-weight: 700;
     margin-bottom: 10px;
@@ -569,7 +604,7 @@ body.light .hero-overlay {
 }
 
 .member-role {
-    color: #d9deff;
+    color: var(--muted);
     font-size: 1.5rem;
     font-weight: 500;
     opacity: 0.8;
@@ -585,7 +620,6 @@ body.light .hero-overlay {
     justify-content: center;
     gap: 10px;
     margin-top: 40px;
-    margin-bottom: 50px;
 }
 
 .dot {
@@ -601,6 +635,10 @@ body.light .hero-overlay {
     background: #a9eccb;
     transform: scale(1.2);
 }
+
+
+/* PREGUNTAS */
+
 
 .faq-list {
   border-top: 1px solid var(--border);
@@ -639,6 +677,10 @@ body.light .hero-overlay {
   margin: -4px 0 22px;
   color: var(--muted);
 }
+
+
+/*  CONTÁCTANOS  */
+
 
 .contact-grid {
   display: grid;
@@ -693,6 +735,11 @@ body.light .hero-overlay {
 .form-field select {
   height: 50px;
   padding: 0 14px;
+}
+
+.form-field select option {
+  background: var(--navy-2);
+  color: var(--text);
 }
 
 .form-field textarea {
@@ -761,6 +808,10 @@ body.light .hero-overlay {
   text-align: center;
 }
 
+
+/*  FOOTER  */
+
+
 .site-footer {
   min-height: 180px;
   display: grid;
@@ -793,6 +844,10 @@ body.light .hero-overlay {
   opacity: 1;
   transform: translateY(0);
 }
+
+
+/*  RESPONSIVO  */
+
 
 @media (max-width: 768px) {
   :root {
@@ -880,23 +935,6 @@ body.light .hero-overlay {
     font-size: 16px;
   }
 
-  .hero-card {
-    width: 100%;
-    max-width: 486px;
-    min-height: 330px;
-    align-self: flex-end;
-    margin-top: 370px;
-    padding: 24px;
-  }
-
-  .dimension-mark span {
-    font-size: 48px;
-  }
-
-  .dimension-mark strong {
-    font-size: 58px;
-  }
-
   .hero-button {
     left: 16px;
     right: 16px;
@@ -919,7 +957,6 @@ body.light .hero-overlay {
 
   .about-grid,
   .process-details,
-  .gallery-grid,
   .contact-grid,
   #contact-form {
     grid-template-columns: 1fr;
@@ -935,11 +972,6 @@ body.light .hero-overlay {
 
   .gallery-main img {
     height: 380px;
-  }
-
-  .gallery-grid figure img,
-  .gallery-visual {
-    height: 260px;
   }
 
   .contact-grid {
@@ -965,14 +997,6 @@ body.light .hero-overlay {
   .team-grid {
     grid-template-columns: 1fr;
   }
-
-  .hero-card {
-    min-height: 310px;
-  }
-
-  .hero-card > p:not(.hero-card-label) {
-    font-size: 12px;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -985,4 +1009,57 @@ body.light .hero-overlay {
     transform: none;
     transition: none;
   }
+}
+
+@media (max-width: 768px) {
+    .about-title {
+        font-size: 4.5rem;
+    }
+
+  .carousel-container {
+    height: 280px;
+    margin-top: 40px;
+  }
+
+  .card {
+    width: min(82vw, 450px);
+    height: clamp(190px, 46vw, 250px);
+  }
+
+    .card.left-2 {
+        transform: translateX(-250px) scale(0.8) translateZ(-300px);
+    }
+
+    .card.left-1 {
+        transform: translateX(-120px) scale(0.9) translateZ(-100px);
+    }
+
+    .card.right-1 {
+        transform: translateX(120px) scale(0.9) translateZ(-100px);
+    }
+
+    .card.right-2 {
+        transform: translateX(250px) scale(0.8) translateZ(-300px);
+    }
+
+    .member-name {
+        font-size: 2rem;
+    }
+
+    .member-role {
+        font-size: 1.2rem;
+    }
+
+    .member-name::before,
+    .member-name::after {
+        width: 50px;
+    }
+
+    .member-name::before {
+        left: -70px;
+    }
+
+    .member-name::after {
+        right: -70px;
+    }
 }
