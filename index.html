@@ -12,7 +12,7 @@
     <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Intel+One+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
     <link rel="stylesheet" href="css/styles.css" />
   </head>
@@ -20,20 +20,20 @@
 
     <!-- Navegación -->
 
-    <header class="site-header" id="inicio">
+    <header class="encabezado-sitio" id="inicio">
       <a class="logo" href="#inicio" aria-label="Ir al inicio">VORTEX<sup>®</sup></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+      <button class="boton-menu" type="button" aria-expanded="false" aria-controls="navegacion-principal">
         <span></span><span></span><span></span>
-        <span class="sr-only">Abrir menú</span>
+        <span class="solo-lectores">Abrir menú</span>
       </button>
-      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+      <nav class="navegacion-principal" id="navegacion-principal" aria-label="Navegación principal">
         <a href="#acerca">Acerca</a>
         <a href="#proceso">Proceso</a>
         <a href="#galeria">Galería</a>
         <a href="#equipo">Equipo</a>
         <a href="#contacto">Contacto</a>
       </nav>
-      <button class="theme-toggle" type="button" aria-label="Cambiar tema" title="Cambiar tema">
+      <button class="boton-tema" type="button" aria-label="Cambiar tema" title="Cambiar tema">
         <span aria-hidden="true">◐</span>
       </button>
     </header>
@@ -43,39 +43,43 @@
 
 
     <main>
-      <section class="hero" aria-labelledby="hero-title">
-        <img class="hero-art" src="img/fondo2.png" alt="Luchador" />
-        <div class="hero-overlay"></div>
-        <p class="hero-kicker">Wild Tech</p>
+      <section class="portada" aria-labelledby="hero-title">
+        <img class="ilustracion-portada" src="img/luchador.png" alt="Luchador" />
+        <div class="trama-portada"></div>
+        <p class="etiqueta-portada">Wild Tech</p>
         <h1 id="hero-title">VORTEX</h1>
-        <p class="hero-slogan">Transforma tu ejercicio en casa en una aventura interactiva.</p>
-        <a class="hero-button" href="#acerca">Conoce el proyecto <span aria-hidden="true">↗</span></a>
+        <p class="descripcion-portada">Transforma tu ejercicio en casa en una aventura interactiva.</p>
+        <a class="boton-portada" href="#acerca">Conoce el proyecto <span aria-hidden="true">↗</span></a>
       </section>
 
 
 <!-- Sección acerca de -->
 
 
-      <section class="section about-section reveal" id="acerca" aria-labelledby="about-title">
-        <div class="section-heading">
+      <section class="seccion seccion-informacion" id="acerca" aria-labelledby="about-title">
+        <div class="titulo-seccion">
           <h2 id="about-title">Combina mecánicas y narrativa 3D interactiva mediante visión artificial</h2>
         </div>
-        <div class="about-grid">
+        <div class="tarjetas-informacion">
           <article>
+            <div class="datos-tarjeta" aria-hidden="true"><span>01</span><span>Contexto</span></div>
             <h3>El problema</h3>
             <p>Hacer ejercicio en casa suele abandonarse por monotonía, y los videojuegos fitness actuales exigen consolas, 
               controles de movimiento o sensores costosos.</p>
           </article>
           <article>
+            <div class="datos-tarjeta" aria-hidden="true"><span>02</span><span>Comunidad</span></div>
             <h3>Beneficiarios</h3>
             <p>Estudiantes, gamers y personas que buscan mantenerse activas en casa de forma entretenida.</p>
           </article>
           <article>
+            <div class="datos-tarjeta" aria-hidden="true"><span>03</span><span>Propuesta</span></div>
             <h3>Solución propuesta</h3>
             <p>VORTEX convierte tu habitación en el escenario de una historia interactiva. La web reconoce tus golpes y movimientos 
               en tiempo real para superar retos narrativos y avanzar en la trama.</p>
           </article>
           <article>
+            <div class="datos-tarjeta" aria-hidden="true"><span>04</span><span>Alcance</span></div>
             <h3>Alcance</h3>
             <p>No requiere sensores externos, guantes inteligentes ni gafas de realidad virtual; tampoco sustituye la técnica ni 
               supervisión de un entrenamiento de boxeo profesional.</p>
@@ -87,28 +91,27 @@
 <!-- Sección del equipo-->
 
 
-      <section class="section team-section reveal" id="equipo" aria-labelledby="team-title">
-        <div class="section-heading">
-          <p class="eyebrow">02 / Equipo</p>
+      <section class="seccion seccion-equipo" id="equipo" aria-labelledby="team-title">
+        <div class="titulo-seccion">
           <h2 id="team-title">Las personas detrás de Vortex.</h2>
         </div>
-        <div class="team-grid">
-          <article class="team-card">
-            <div class="avatar" aria-hidden="true">MC</div>
+        <div class="integrantes-equipo">
+          <article class="tarjeta-integrante">
+            <div class="iniciales-integrante" aria-hidden="true">MC</div>
             <h3>Mafer Can</h3>
-            <p class="role">Ingeniería en Desarrollo de Tecnología y Software</p>
+            <p class="rol-integrante">Ingeniería en Desarrollo de Tecnología y Software</p>
             <p>Diseño de interfaz, componentes visuales y experiencia responsiva.</p>
           </article>
-          <article class="team-card">
-            <div class="avatar" aria-hidden="true">LG</div>
+          <article class="tarjeta-integrante">
+            <div class="iniciales-integrante" aria-hidden="true">LG</div>
             <h3>Larissa García</h3>
-            <p class="role">Ingeniería en Desarrollo de Tecnología y Software</p>
+            <p class="rol-integrante">Ingeniería en Desarrollo de Tecnología y Software</p>
             <p>Diseño y ejecución de pruebas funcionales, validación de mecánicas y control de calidad.</p>
           </article>
-          <article class="team-card">
-            <div class="avatar" aria-hidden="true">RC</div>
+          <article class="tarjeta-integrante">
+            <div class="iniciales-integrante" aria-hidden="true">RC</div>
             <h3>Rodin Coronado</h3>
-            <p class="role">Ingeniería en Desarrollo de Tecnología y Software</p>
+            <p class="rol-integrante">Ingeniería en Desarrollo de Tecnología y Software</p>
             <p>El arquitecto de software y desarrollador del proyecto.</p>
           </article>
         </div>
@@ -118,19 +121,19 @@
 <!-- Sección del proceso-->
 
 
-      <section class="section process-section reveal" id="proceso" aria-labelledby="process-title">
-        <div class="section-heading">
-          <p class="eyebrow">03 / Proceso</p>
+      <section class="seccion seccion-proceso" id="proceso" aria-labelledby="process-title">
+        <div class="titulo-seccion">
+          <p class="etiqueta-seccion">03 / Proceso</p>
           <h2 id="process-title">De la investigación al resultado.</h2>
         </div>
-        <ol class="timeline">
+        <ol class="linea-tiempo">
           <li><span>01</span><div><h3>Investigación</h3><p>Definimos público, referencias visuales y requerimientos del proyecto.</p></div></li>
           <li><span>02</span><div><h3>Diseño UX/UI</h3><p>Construimos wireframes, paleta, tipografías y mockups.</p></div></li>
           <li><span>03</span><div><h3>Prototipo</h3><p>Desarrollamos la estructura visual y probamos la navegación principal.</p></div></li>
           <li><span>04</span><div><h3>Detección de movimiento</h3><p>Integramos visión artificial para reconocer golpes de shadow boxing con la webcam.</p></div></li>
           <li><span>05</span><div><h3>Motor del juego y datos</h3><p>Realizamos la conexión a la base de datos y entorno en Docker. ¡Es lo último que llevamos!</p></div></li>
         </ol>
-        <div class="process-details">
+        <div class="detalles-proceso">
           <article>
             <h3>Tecnologías y herramientas</h3>
             <p>React, Vite, API, HTML5, CSS, JavaScript, Visual Studio Code, Figma y navegador de pruebas.</p>
@@ -147,48 +150,68 @@
 <!-- Sección de galería-->
 
 
-      <section class="section gallery-section reveal" id="galeria" aria-labelledby="gallery-title">
-        <div class="section-heading">
-          <p class="eyebrow">04 / Galería</p>
-          <h2 id="gallery-title">Galería</h2>
+      <section class="seccion seccion-galeria" id="galeria" aria-labelledby="gallery-title">
+        <div class="titulo-seccion titulo-galeria">
+          <p class="etiqueta-seccion">04 / Archivo visual</p>
+          <h2 id="gallery-title">Vortex, cuadro por cuadro.</h2>
         </div>
-        <div class="carousel-container">
-        <button class="nav-arrow left"><i class="ri-arrow-left-s-line"></i></button>
-        <div class="carousel-track">
-            <div class="card" data-index="0">
-                <img src="img/menu.png" alt="Pantalla del menú principal">
+        <div class="galeria">
+          <article class="elemento-galeria">
+            <div class="medio-galeria">
+              <img src="img/menu.png" alt="Menú principal de Vortex" loading="lazy" />
             </div>
-            <div class="card" data-index="1">
-                <img src="img/guardia.png" alt="Posición de guardia jugando Vortex">
+            <div class="descripcion-galeria">
+              <h3>Menú principal</h3>
+              <p>¡Explora nuestras configuraciones!</p>
             </div>
-            <div class="card" data-index="2">
-                <img src="img/gancho.png" alt="Posición de gancho jugando Vortex">
+          </article>
+          <article class="elemento-galeria">
+            <div class="medio-galeria">
+              <img src="img/guardia.png" alt="Posición de guardia en Vortex" loading="lazy" />
             </div>
-            <div class="card" data-index="3">
-                <img src="img/estadisticas.png" alt="Pantalla de estadísticas completas">
+            <div class="descripcion-galeria">
+              <h3>Posición de guardia</h3>
+              <p>¡Mírate, así se hace!</p>
             </div>
-            <div class="card" data-index="4">
-                <img src="img/niveles.png" alt="Pantalla de niveles de Vortex">
+          </article>
+          <article class="elemento-galeria">
+            <div class="medio-galeria">
+              <img src="img/gancho.png" alt="Movimiento de gancho en Vortex" loading="lazy" />
             </div>
-            <div class="card" data-index="5">
-                <video src="img/gameplay.mp4" muted controls>
-                  Tu navegador no soporta la reproducción de video.
-                </video>
+            <div class="descripcion-galeria">
+              <h3>Posición de gancho</h3>
+              <p>¡Aprende a golpear!</p>
             </div>
-        </div>
-        <button class="nav-arrow right"><i class="ri-arrow-right-s-line"></i></button>
-        </div>
-        <div class="member-info">
-          <h2 class="member-name">Menú principal</h2>
-          <p class="member-role">¡Explora nuestras configuraciones!</p>
-        </div>
-        <div class="dots">
-          <div class="dot active" data-index="0"></div>
-          <div class="dot" data-index="1"></div>
-          <div class="dot" data-index="2"></div>
-          <div class="dot" data-index="3"></div>
-          <div class="dot" data-index="4"></div>
-          <div class="dot" data-index="5"></div>
+          </article>
+          <article class="elemento-galeria">
+            <div class="medio-galeria">
+              <img src="img/estadisticas.png" alt="Resumen de estadísticas de entrenamiento" loading="lazy" />
+            </div>
+            <div class="descripcion-galeria">
+              <h3>Estadísticas</h3>
+              <p>¡Estadísticas completas!</p>
+            </div>
+          </article>
+          <article class="elemento-galeria">
+            <div class="medio-galeria">
+              <img src="img/niveles.png" alt="Selección de niveles de Vortex" loading="lazy" />
+            </div>
+            <div class="descripcion-galeria">
+              <h3>Niveles</h3>
+              <p>Disponibles tras avanzar en la trama.</p>
+            </div>
+          </article>
+          <article class="elemento-galeria">
+            <div class="medio-galeria">
+              <video src="img/gameplay.mp4" poster="img/gancho.png" muted controls playsinline preload="metadata" aria-label="Gameplay de Vortex">
+                Tu navegador no soporta la reproducción de video.
+              </video>
+            </div>
+            <div class="descripcion-galeria">
+              <h3>Gameplay</h3>
+              <p>Esto es Vortex.</p>
+            </div>
+          </article>
         </div>
       </section>
 
@@ -196,12 +219,12 @@
 <!-- Seción de Preguntas frecuentes-->
 
 
-      <section class="section faq-section reveal" id="faq" aria-labelledby="faq-title">
-        <div class="section-heading">
-          <p class="eyebrow">Extra / Preguntas</p>
+      <section class="seccion seccion-preguntas" id="faq" aria-labelledby="faq-title">
+        <div class="titulo-seccion">
+          <p class="etiqueta-seccion">Extra / Preguntas</p>
           <h2 id="faq-title">Preguntas frecuentes.</h2>
         </div>
-        <div class="faq-list">
+        <div class="lista-preguntas">
           <details><summary>¿Qué es Vortex?</summary><p>Es una plataforma web interactiva de entrenamiento físico gamificado 
             (exergame) centrada en Shadow Boxing asistido por Inteligencia Artificial y visión por computadora. 
             El sistema permite a los usuarios entrenar golpes, combinaciones y reflejos en tiempo real con seguimiento de 
@@ -217,38 +240,38 @@
 <!-- Sección de contacto-->
 
 
-      <section class="section contact-section reveal" id="contacto" aria-labelledby="contact-title">
-        <div class="section-heading">
-          <p class="eyebrow">05 / Contacto</p>
+      <section class="seccion seccion-contacto" id="contacto" aria-labelledby="contact-title">
+        <div class="titulo-seccion">
+          <p class="etiqueta-seccion">05 / Contacto</p>
           <h2 id="contact-title">¿Tienes sugerencias para Vortex? Contáctanos.</h2>
         </div>
-        <div class="contact-grid">
-          <div class="contact-info">
+        <div class="contenido-contacto">
+          <div class="datos-contacto">
             <p><strong>Correo del representante</strong><br /><a href="mailto:15246509@modelo.edu.mx">15246509@modelo.edu.mx</a></p>
             <p><strong>Institución</strong><br />Universidad Modelo</p>
           </div>
-          <form id="contact-form" novalidate>
-            <div class="form-field">
+          <form id="formulario-contacto" novalidate>
+            <div class="campo-formulario">
               <label for="name">Nombre completo *</label>
               <input id="name" name="name" type="text" required autocomplete="name" />
-              <span class="error-message" id="name-error"></span>
+              <span class="mensaje-error" id="name-error"></span>
             </div>
-            <div class="form-field">
+            <div class="campo-formulario">
               <label for="email">Correo electrónico *</label>
               <input id="email" name="email" type="email" required autocomplete="email" />
-              <span class="error-message" id="email-error"></span>
+              <span class="mensaje-error" id="email-error"></span>
             </div>
-            <div class="form-field">
+            <div class="campo-formulario">
               <label for="phone">Teléfono</label>
               <input id="phone" name="phone" type="tel" autocomplete="tel" />
-              <span class="error-message" id="phone-error"></span>
+              <span class="mensaje-error" id="phone-error"></span>
             </div>
-            <div class="form-field">
+            <div class="campo-formulario">
               <label for="institution">Institución u organización</label>
               <input id="institution" name="institution" type="text" autocomplete="organization" />
-              <span class="error-message" id="institution-error"></span>
+              <span class="mensaje-error" id="institution-error"></span>
             </div>
-            <div class="form-field">
+            <div class="campo-formulario">
               <label for="reason">Motivo de contacto *</label>
               <select id="reason" name="reason" required>
                 <option value="">Selecciona una opción</option>
@@ -257,20 +280,20 @@
                 <option value="patrocinio">Inversión o patrocinio</option>
                 <option value="otro">Otro</option>
               </select>
-              <span class="error-message" id="reason-error"></span>
+              <span class="mensaje-error" id="reason-error"></span>
             </div>
-            <div class="form-field form-field-full">
+            <div class="campo-formulario campo-completo">
               <label for="message">Mensaje *</label>
               <textarea id="message" name="message" minlength="20" required></textarea>
-              <span class="error-message" id="message-error"></span>
+              <span class="mensaje-error" id="message-error"></span>
             </div>
-            <div class="privacy-field form-field-full">
+            <div class="aviso-privacidad campo-completo">
               <input id="privacy" name="privacy" type="checkbox" required />
               <label for="privacy">Acepto que mis datos se usen solo para responder este mensaje.</label>
-              <span class="error-message" id="privacy-error"></span>
+              <span class="mensaje-error" id="privacy-error"></span>
             </div>
-            <button class="submit-button form-field-full" type="submit">Enviar mensaje ↗</button>
-            <p class="form-success form-field-full" id="form-success" role="status" aria-live="polite"></p>
+            <button class="boton-enviar campo-completo" type="submit">Enviar mensaje ↗</button>
+            <p class="mensaje-exito campo-completo" id="mensaje-exito" role="status" aria-live="polite"></p>
           </form>
         </div>
       </section>
@@ -280,8 +303,8 @@
 <!-- Footer-->
 
 
-    <footer class="site-footer">
-      <a class="footer-logo" href="#inicio">VORTEX<sup>®</sup></a>
+    <footer class="pie-pagina">
+      <a class="logo-pie" href="#inicio">VORTEX<sup>®</sup></a>
       <p>Equipo Vortex · Mafer Can · Lari García · Rodin Coronado · Desarrollo Web I · Universidad Modelo · 2026</p>
       <a href="https://github.com/Rodiiin/VORTEX" target="_blank" rel="noopener noreferrer" aria-label="Repositorio del proyecto">Repositorio ↗</a>
     </footer>
